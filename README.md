@@ -21,4 +21,5 @@ Thus, for each starting timepoint, we obtained a track of the virtual agent, whi
 Until 2013, sea surface temperatures were always insufficient for _D. coriacea_ to enter White Sea. Since 2013 till 2021 approximately each second year was suitable for entering the aquatory. From 2022 till 2026, there were 14 – 60 days suitable for entering the White Sea each year (Fig. 1). RTL was growing significantly during 2003 – 2026 (Rs = 0.278, p < 0.0001), reflecting growing suitability of the White Sea for  _D. coriacea_.
 
 <img width="1687" height="1687" alt="CherepakhaV3" src="https://github.com/user-attachments/assets/fa49e610-af32-4726-b2f6-97c4940e9ef3" />
+
 **Fig.1.** _Suitability of the White Sea for D. coriacea. Upper panel: relative track length (RTL) of the virtual agent. The greater is RTL, the shorter and supposedly more probable the track from Gulfstream to the White Sea. Lower panel: the distribution of daily RTL over the studied time period. Large yellow points indicate mean per-year RTL._
