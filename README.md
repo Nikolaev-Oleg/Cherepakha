@@ -3,7 +3,7 @@ Virtual agent called Cherepakha finds its path on a map of White sea surface tem
 
 
 ## Methods 
-To simulate temperature-constrained turtle dispersal, we implemented a grid-based individual-based movement model (Cherepakha algorithm) operating across two spatially aligned raster layers: a sea surface temperature (SST) grid and a distance-to-target grid. 
+To simulate temperature-constrained _Dermochelys coriacea_ dispersal, we implemented a grid-based individual-based movement model (Cherepakha algorithm) operating across two spatially aligned raster layers: a sea surface temperature (SST) grid and a distance-to-target grid. 
 On a distance-to target grid the Dijkstra distance was measured from [**70.2265, 33.1474**]. The coastlines were considered as constraints. Euclidean distance between pixels was applied, i.e. pixel diagonal was considered sqrt(2) times as large as its side.
 For an SST grid, the Multi-scale Ultra-high Resolution (MUR) SST Analysis fv04.1 data with daily time resolution for 2003–2026 was downloaded from NOAA ERDDAP website (https://coastwatch.pfeg.noaa.gov/erddap, accessed 15.11.2026).
 The download was temporarily constrained by May 20 – September 20 each year and spatially constrained by [**63.23861, 31.7313**] and [**70.77235, 44.96159**]. 
@@ -16,3 +16,6 @@ On a single daily SST grid, the virtual agent was allowed to pass not more than 
 
 As we were interested in when the turtle finally reached the White sea rather than when it left the Gulfstream, the virtual agent moved backwards in time starting from each date from May 20 to September 20 till May 20. If the destination was not reached until May 20, we considered it unreachable from the current starting timepoint.
 Thus, for each starting timepoint, we obtained a track of the virtual agent, which either reached the destination or not. The number of steps for the current track (**Ncurrent**) was compared to the minimum number of steps required with no thermal constraints (**Nmin**). The proportion of **Nmin/Ncurrent** is referred to as relative track length (**RTL**) and is a measure of the destination reachability. For the tracks which did not reach the destination, **RLT** was set to 0.
+
+## Results
+Until 2013, sea surface temperatures were always insufficient for _D. coriacea_ to enter White Sea. Since 2013 till 2021 approximately each second year was suitable for entering the aquatory. From 2022 till 2026, there were 14 – 60 days suitable for entering the White Sea each year (Fig. 1). RTL was growing significantly during 2003 – 2026 (Rs = 0.278, p < 0.0001), reflecting growing suitability of the White Sea for  _D. coriacea_.
