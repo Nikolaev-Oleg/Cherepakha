@@ -6,7 +6,7 @@ library(patchwork)
 min.path <- 882
 df <- data.frame(day = NA, success = NA, path = NA, year = NA)
 for(year in 2003:2026){
-  temp <- read.csv(glue('./LandSat/logs_{year}.csv')) %>%
+  temp <- read.csv(glue('./logs/logs_{year}.csv')) %>%
     mutate(day = str_remove(day, ' 09:00:00'),
            year = year,
            day = str_sub(day, 6, 10),
