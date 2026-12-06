@@ -25,7 +25,11 @@ Until 2013, sea surface temperatures were always insufficient for _D. coriacea_ 
 **Fig.1.** _Suitability of the White Sea for D. coriacea. Upper panel: relative track length (RTL) of the virtual agent. The greater is RTL, the shorter and supposedly more probable the track from Gulfstream to the White Sea. Lower panel: the distribution of daily RTL over the studied time period. Large yellow points indicate mean per-year RTL._
 
 ## Implementation
+
 **dijkstra_distance.R** computes Dijkstra distance map and returns a **dijkstra.rda** object.
+
 **Cherepakha.R** computes the track and returns its logs (stored in **logs/** directory).
+
 **cherepakha_fig1.R** draws Fig.1 based on the logs
+
 **random_map_generator.R** generates a random map which can be used to test **dijkstra_distance.R**
